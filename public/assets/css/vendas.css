@@ -1,0 +1,294 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: url(/assets/imagens/fundo.png);
+  font-family: "Poppins", sans-serif;
+  color: #222;
+}
+
+/* Título */
+.titulo {
+  color: #612F00;
+  font-weight: 700;
+  font-size: 28px;
+  margin: 24px 50px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Container que segura todos os pedidos */
+.pedidos {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 0 50px 60px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Card do pedido */
+.pedido {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 20px 22px;
+  width: 700px;
+  margin-top: 20px;
+  height: 290px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+/* Cabeçalho do pedido */
+.numero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  color: #6E6E6E;
+  font-weight: 600;
+}
+
+/* Botões de status */
+.botaoStatus {
+  border: none;
+  border-radius: 10px;
+  padding: 6px 12px;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* Cores dos status */
+.botaoStatus.verde {
+  background: #E6F5EC;
+  color: #2E8B57;
+}
+
+.botaoStatus.amarelo {
+  background: #FFF7E0;
+  color: #D49B00;
+}
+
+.botaoStatus.vermelho {
+  background: #FFE6E6;
+  color: #C62828;
+}
+
+.botaoStatus.azul {
+  background: #E5F1FF;
+  color: #1C6DD0;
+}
+
+.botaoStatus.laranja {
+  background: #FFEBD9;
+  color: #D96A00;
+}
+
+.botaoStatus.cinza {
+  background: #EDEDED;
+  color: #555;
+}
+
+/* Área do resumo */
+.outros {
+  padding: 6px 6px 16px 6px;
+}
+
+/* Bloco de resumo */
+.bloco {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.bloco .img img {
+  width: 54px;
+  height: 54px;
+}
+
+.bloco .data strong {
+  font-size: 18px;
+  color: #612F00;
+}
+
+.bloco .data p {
+  color: #6E6E6E;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+/* Caixas de valores */
+.caixas {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  margin-top: 30px;
+  align-items: center;
+}
+
+.caixa {
+  background: #F9F6EF;
+  height: 100px;
+  width: 250px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.caixa strong {
+  font-size: 20px;
+  color: black;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+.caixa p {
+  color: #6E6E6E;
+  font-weight: 600;
+}
+
+/* Produtos */
+.produto {
+  width: 350px;
+}
+
+.produto .pr {
+  width: 300px;
+  text-align: center;
+  margin-bottom: 14px;
+  color: black;
+}
+
+/* ===========================
+   CLIENTE
+   =========================== */
+
+.cliente {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 20px;
+  height: 290px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cliente-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cliente-topo p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cliente-topo button {
+  background-color: #FF8D22;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease-in-out;
+}
+
+/* Informações do cliente */
+.cliente-info {
+  margin: 10px 0;
+  width: 300px;
+
+  .local {
+    margin-left: 5px;
+
+  }
+}
+
+.cliente-info h1 {
+  font-size: 18px;
+  margin-bottom: 5px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cliente-info h1 img {
+  height: 55px;
+}
+
+.cliente-info p {
+  display: flex;
+  margin-top: 15px;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  color: #555;
+  font-weight: 600;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 10px 0;
+}
+
+/* ===========================
+   AÇÕES DO CLIENTE
+   =========================== */
+
+.cliente-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.cliente-acoes button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #FA7900;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.cliente-acoes .msg {
+  background-color: #FAF7F1;
+}
+
+/* Select parecido com botão */
+.status-select {
+  background-color: #FAF7F1;
+  color: #FA7900;
+  border: none;
+  padding: 13px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 15px;
+  appearance: none;
+  background-image: url('/assets/imagens/status.png');
+  background-repeat: no-repeat;
+  background-position: 10px center;
+  background-size: 18px;
+  padding-left: 40px;
+}
+
+.status-select::-ms-expand {
+  display: none;
+}

@@ -1,0 +1,196 @@
+@import url(https://db.onlinewebfonts.com/c/f833a8db3f858c83100d9ed55ea5cec4?family=Brooklyn+Samuels+W00+No5+Bold);
+@import url(https://db.onlinewebfonts.com/c/a9db6cd9116ff56da3875b35444f0c45?family=GothamBook);
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background: #F9F6EF;
+}
+
+main {
+    background: white;
+    width: 850px;
+    padding: 40px 50px;
+    border-radius: 16px;
+    margin-bottom: 40px;
+    position: relative;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+main h1 {
+    font-size: 30px;
+    color: #612f00;
+    margin-top: 0;
+    margin-bottom: 40px;
+    font-family: "Brooklyn Samuels W00 No5 Bold";
+}
+
+.editar-produto {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.bloco {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 25px;
+}
+
+.campo label {
+    font-size: 18px;
+    font-weight: 600;
+    color: #5a3b0b;
+    margin-bottom: 6px;
+    display: block;
+    font-family: "Brooklyn Samuels W00 No5 Bold";
+}
+
+.imgt {
+    font-size: 18px;
+    font-weight: 600;
+    color: #5a3b0b;
+    margin-bottom: 6px;
+    display: block;
+    margin-top: 20px;
+    font-family: "Brooklyn Samuels W00 No5 Bold";
+}
+
+.campo input[type="text"],
+.campo input[type="number"],
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #d4b48c;
+    background: #fff;
+    color: #5a3b0b;
+    font-size: 15px;
+    box-sizing: border-box;
+    font-family: "GothamBook";
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+.campo.imagem {
+    text-align: center;
+    border: 2px dashed #d4b48c;
+    padding: 28px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+
+    img {
+        width: 50px;
+    }
+}
+
+.campo.imagem p {
+    color: #7a5a28;
+    font-size: 14px;
+    margin-top: 10px;
+    font-family: "GothamBook";
+}
+
+.spice-level {
+    display: flex;
+    flex-direction: column;
+}
+
+.spice-slider {
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.spice-slider input[type="range"] {
+    width: 100%;
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(to right, #8b4513 0%, #ff8c42 50%, #d2691e 100%);
+    outline: none;
+    appearance: none;
+    cursor: pointer;
+}
+
+.spice-slider input[type="range"]::-webkit-slider-thumb {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #ff8c42;
+    cursor: pointer;
+    border: 3px solid white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.spice-slider input[type="range"]::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #ff8c42;
+    cursor: pointer;
+    border: 3px solid white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.spice-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #666;
+    margin-top: 8px;
+    span {
+        font-family: "GothamBook";
+    }
+}
+.adicionar {
+    grid-column: 1;
+    margin-top: 18px;
+    padding: 12px 0;
+    width: 100%;
+    border: 2px solid #e67600;
+    color: #e67600;
+    font-weight: 600;
+    background: transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+
+    p {
+        color: #612F00;
+        font-family: "GothamBook";
+    }
+}
+
+.remover {
+    grid-column: 2;
+    margin-top: 18px;
+    width: 100%;
+    background: #e67600;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    padding: 12px 0;
+    font-size: 15px;
+    p {
+        color: #612F00;
+        font-family: "GothamBook";
+    }
+}

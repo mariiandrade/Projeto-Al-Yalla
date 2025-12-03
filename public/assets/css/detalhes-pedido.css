@@ -1,0 +1,102 @@
+@import url(https://db.onlinewebfonts.com/c/9a2bc11be56851dde98c1b49302cc21a?family=Gotham+Medium);
+@import url(https://db.onlinewebfonts.com/c/f833a8db3f858c83100d9ed55ea5cec4?family=Brooklyn+Samuels+W00+No5+Bold);
+
+body {
+    background-color: #F9F6EF;
+    color: #3a2e1e;
+}
+
+.detalhes-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem 5rem;
+}
+
+.titulo {
+    color: #7b4a00;
+    align-self: flex-start;
+    margin-left: 1.5rem;
+    margin-bottom: 1.5rem;
+    font-family: "Brooklyn Samuels W00 No5 Bold";
+
+    img {
+        width: 10px;
+    }
+}
+
+.card-pedido {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    width: 90%;
+    max-width: 460px;
+    padding: 1.5rem 1.5rem 2rem;
+}
+
+.linha {
+    margin-bottom: 1rem;
+    position: relative;
+
+    span {
+        font-size: 0.9rem;
+        color: #7d7d7d;
+        display: block;
+        margin-bottom: 2px;
+        font-family: "Gotham Medium";
+    }
+
+    .linha p {
+        font-size: 1rem;
+        color: #000000;
+        margin: 0;
+        font-family: "Gotham Medium";
+    }
+
+    .num-pedido {
+        position: absolute;
+        right: 0;
+        top: 0;
+        color: #7d7d7d;
+    }
+}
+
+.linha:not(:last-child)::after {
+    content: "";
+    display: block;
+    height: 1px;
+    background-color: #e4e0d8;
+    margin-top: 3px;
+}
+
+
+.duas-colunas {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+
+    div {
+        width: 48%;
+    }
+}
+
+.valor {
+    font-weight: 600;
+    color: #2b2b2b;
+}
+
+.itens p {
+    line-height: 1.4;
+}
+
+.status p {
+    color: #2b2b2b;
+}
+
+p {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #000000;
+    margin: 0;
+    font-family: "Gotham Medium";
+}

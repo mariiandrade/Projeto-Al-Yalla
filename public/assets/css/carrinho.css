@@ -1,0 +1,341 @@
+@import url(https://db.onlinewebfonts.com/c/a9db6cd9116ff56da3875b35444f0c45?family=GothamBook);
+@import url(https://db.onlinewebfonts.com/c/9a2bc11be56851dde98c1b49302cc21a?family=Gotham+Medium);
+@import url(https://db.onlinewebfonts.com/c/f833a8db3f858c83100d9ed55ea5cec4?family=Brooklyn+Samuels+W00+No5+Bold);
+
+body {
+    margin: 0;
+    padding: 0;
+    background: url(/assets/imagens/fundo.png);
+
+}
+
+.titulo {
+    color: #7b4a00;
+    align-self: flex-start;
+    margin-left: 1.5rem;
+    margin-bottom: 1.5rem;
+    font-family: "Brooklyn Samuels W00 No5 Bold";
+
+    img {
+        width: 10px;
+    }
+}
+
+.tudo {
+    display: flex;
+   
+}
+
+.carrinho-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 40px auto;
+    max-width: 1000px;
+    flex-direction: column;
+}
+
+.coluna-esquerda {
+    padding: 20px;
+    flex: 2;
+    
+}
+
+
+.produto {
+    background: #fff;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+    transition: transform 0.2s;
+    width: 440px;
+    height: 200px;
+
+
+    .produto:hover {
+        transform: scale(1.01);
+    }
+
+    img {
+        height: 180px;
+        object-fit: cover;
+        margin-left: 15px;
+        width:200px ;
+    }
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    width: 100%;
+    padding: 10px;
+    height: 100%;
+    color: #000000;
+     font-family: "Gotham Medium";
+
+    h3 {
+        color: #2c2c2c;
+        font-family: "Gotham Medium";
+        margin-top: 10px;
+        font-size: 15px;
+    }
+
+    p {
+        font-size: 15px;
+        color: #555;
+        font-family: "GothamBook";
+    }
+
+    span {
+        margin-top: 5px;
+        font-size: 15px;
+    }
+}
+
+.preco {
+    font-weight: bold;
+    font-family: "Gotham Medium";
+}
+
+.quantidade {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    button {
+        color: white;
+        border: none;
+        font-size: 20px;
+        width: 35px;
+        height: 35px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    button:hover {
+        background: #d47b00;
+    }
+
+    span {
+        font-size: 18px;
+        min-width: 30px;
+        text-align: center;
+
+    }
+
+}
+
+
+.resumo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    p {
+        display: flex;
+        justify-content: space-between;
+        margin: 8px 0;
+        color: #444;
+        font-size: 0.9rem;
+        font-family: "Gotham Medium";
+
+    }
+}
+
+.cupom {
+    display: flex;
+    gap: 10px;
+
+    .selectcupom {
+        margin-top: 10px;
+    }
+
+    img {
+        width: 70px;
+        margin-left: 25px;
+        margin-bottom: 15px;
+    }
+
+    strong {
+        font-family: "Gotham Medium";
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    p {
+        font-family: "Gotham Medium";
+        color: #6E6E6E;
+    }
+
+}
+
+.total {
+    font-size: 0.95rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    p {
+        display: flex;
+        justify-content: space-between;
+        margin: 6px 0;
+        color: #6E6E6E;
+        font-family: "Gotham Medium";
+
+    }
+
+    h5 {
+        display: flex;
+        justify-content: space-between;
+        font-size: 20px;
+        margin-top: 10px;
+        color: #6E6E6E;
+        font-family: "Gotham Medium";
+
+    }
+}
+
+
+.card-pedido {
+    background-color: #fff;
+    padding: 1.5rem 1.5rem 2rem;
+    margin-top: 85px;
+    height: 550px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.08);
+
+}
+
+.linha {
+    margin-bottom: 1rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    span {
+        font-size: 0.9rem;
+        color: #7d7d7d;
+        display: block;
+        margin-bottom: 2px;
+        font-family: "Gotham Medium";
+    }
+
+    .linha p {
+        font-size: 1rem;
+        color: #000000;
+        margin: 0;
+        font-family: "Gotham Medium";
+    }
+
+    .pe {
+        font-family: "Gotham Medium";
+
+    }
+
+    .num-pedido {
+        position: absolute;
+        right: 0;
+        top: 0;
+        color: #7d7d7d;
+    }
+
+}
+
+
+
+.pagamento-container {
+    width: 700px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.card-pagamento {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.08);
+    text-align: center;
+
+    h3 {
+        margin-bottom: 20px;
+        font-weight: bold;
+        color: #333;
+        font-family: "Gotham Medium";
+    }
+}
+
+.opcao:hover {
+    background: #eaad6c;
+}
+.opcao.ativo {
+  background: #eaad6c;
+  color: #fff;
+}
+
+.opcao {
+    width: 100%;
+    height: 45px;
+    border: 1px solid #d5d5d5;
+    background: #ffffff;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    margin-bottom: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+
+    span {
+        font-family: "Gotham Medium";
+        color: #6E6E6E;
+    }
+
+}
+
+ .imgs {
+        width: 22px;
+        margin-right: 12px;
+    }
+
+.finalizar {
+    grid-column: 1;
+    margin-top: 18px;
+    padding: 12px 0;
+    width: 100%;
+    border: #e67600;
+    color: #ffffff;
+    background-color: #e67600;
+    cursor: pointer;
+    font-size: 20px;
+    font-family: "Brooklyn Samuels W00 No5 Bold";
+}
+.qty-box {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.qty-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #333;
+    padding: 0 5px;
+}
+
+.qty-input {
+    width: 45px;
+    height: 30px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    font-size: 14px;
+    outline: none;
+}

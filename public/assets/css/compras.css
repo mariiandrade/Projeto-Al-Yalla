@@ -1,0 +1,253 @@
+@import url(https://db.onlinewebfonts.com/c/9a2bc11be56851dde98c1b49302cc21a?family=Gotham+Medium);
+@import url(https://db.onlinewebfonts.com/c/f833a8db3f858c83100d9ed55ea5cec4?family=Brooklyn+Samuels+W00+No5+Bold);
+@import url(https://db.onlinewebfonts.com/c/a9db6cd9116ff56da3875b35444f0c45?family=GothamBook);
+body{
+    background: url(/assets/imagens/fundo.png);
+}
+.titulo{
+  h1{
+     font-family: "Brooklyn Samuels W00 No5 Bold";
+  }
+    color: #612F00;
+    margin-left: 30px;
+}
+.subtitulo{
+    color: #6E6E6E;
+    margin-bottom: 40px;
+    margin-left: 30px;
+}
+
+.filtros{
+    background-color: white;
+    box-shadow:rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+    width: 1250px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 7px;
+    .titulo2{
+        margin-bottom: 20px;
+        }
+
+    .filtro{ 
+        display: flex;
+        gap: 40px;
+      
+        button{
+            font-weight: 630;
+            font-size: 15px;
+            color: #6E6E6E;
+            background: white;
+            border: 0.5px solid rgb(147, 143, 143);
+            height:40px ; 
+            width: 130px;      
+            border-radius: 12px;
+          
+         }
+         .ativo{
+             background: linear-gradient(50deg, #f17000, #e20202);
+            color: white;
+         }
+    }
+}
+
+.lista-pedidos {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  width: 1300px;
+  margin:0  auto;
+}
+
+
+.pedido {
+  background: white;
+  border-radius: 12px;
+  box-shadow:rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+  padding: 18px 20px;
+  transition: 0.2s ease;
+
+}
+
+.pedido:hover {
+  transform: translateY(-3px);
+}
+
+.topo-pedido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  
+
+  h3 {
+  font-size: 1.1rem;
+  color: #3c3c3c;
+  font-weight: 600;
+}
+
+img {
+  width: 20px;
+}
+button {
+  border: none;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  padding: 4px 10px;
+  font-weight: 600;
+}
+
+
+}
+
+.status .pendente {
+  background: #f3ff115f;
+  color: #FFB900;
+   border-radius: 25px;
+  width: 130px;
+}
+
+.status .em-preparo {
+  background: #fa79004b;
+  color: #FA7900;
+  border-radius: 25px;
+   width: 130px;
+}
+
+.status .saiu-entrega {
+  background: #8a38f542;
+  color: #8A38F5;
+  border-radius: 25px;
+  width: 130px;
+}
+
+.status .entregue {
+  background: #00b92250;
+  color: #00B922;
+   border-radius: 25px;
+  width: 130px;
+}
+
+.status .cancelado {
+  background: #ff02025e;
+  color: #FF0202;
+   border-radius: 25px;
+  width: 130px;
+}
+
+.info-pedido {
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+
+}
+
+.data-preco {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+
+  span {
+  font-size: 0.9rem;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+}
+
+
+.data-preco strong {
+  font-size: 1rem;
+  color: #333;
+}
+
+.info-pedido{
+
+    p{
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+}
+
+
+.acoes {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  .ver {
+  background: linear-gradient(90deg, #FF8C1A, #FF5E00);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600; 
+}
+
+    .cancelar {
+  background: linear-gradient(90deg, #E53935, #B71C1C);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600; 
+}
+}
+
+.resumo-pedidos {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  gap: 25px;
+  margin: 50px auto;
+  width: 1250px;
+  
+
+  .box {
+  width: 350px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background:white;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.08);
+}
+
+}
+
+
+/* ======== ÍCONES ======== */
+.resumo-pedidos .box img {
+  width: 43px;
+  height: 38px;
+}
+
+/* ======== TEXTOS ======== */
+.resumo-pedidos .info {
+  display: flex;
+  flex-direction: column;
+}
+
+.resumo-pedidos .info strong {
+  font-size: 22px;
+  color: #000;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.resumo-pedidos .info p {
+  font-size: 0.9rem;
+  color: #555;
+}

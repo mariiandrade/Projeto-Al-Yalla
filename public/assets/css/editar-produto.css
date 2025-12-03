@@ -1,0 +1,128 @@
+@import url(https://db.onlinewebfonts.com/c/f833a8db3f858c83100d9ed55ea5cec4?family=Brooklyn+Samuels+W00+No5+Bold);
+@import url(https://db.onlinewebfonts.com/c/a9db6cd9116ff56da3875b35444f0c45?family=GothamBook);
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background: #F9F6EF;
+}
+
+main {
+    background: white;
+    width: 850px;
+    padding: 40px 50px;
+    border-radius: 16px;
+    position: relative;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+    h1 {
+        font-size: 30px;
+        color: #612f00;
+        margin-top: 0;
+        margin-bottom: 40px;
+        font-family: "Brooklyn Samuels W00 No5 Bold";
+    }
+}
+
+.editar-produto {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.bloco {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 25px;
+    
+}
+
+.campo label {
+    font-size: 18px;
+    font-weight: 600;
+    color: #5a3b0b;
+    margin-bottom: 6px;
+    display: block;
+    font-family: "Brooklyn Samuels W00 No5 Bold";
+    margin-top: 6px;
+}
+
+.imgt {
+    font-size: 18px;
+    font-weight: 600;
+    color: #5a3b0b;
+    margin-bottom: 6px;
+    display: block;
+    margin-top: 20px;
+    font-family: "Brooklyn Samuels W00 No5 Bold";
+}
+
+
+
+.campo.imagem {
+    text-align: center;
+    border: 2px dashed #d4b48c;
+    padding: 28px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+
+    img {
+        width: 50px;
+    }
+}
+
+.campo.imagem p {
+    color: #7a5a28;
+    font-size: 14px;
+    margin-top: 10px;
+    font-family: "GothamBook";
+}
+
+.adicionar {
+    grid-column: 1;
+    margin-top: 18px;
+    padding: 12px 0;
+    width: 100%;
+    border: 2px solid #e67600;
+    color: #e67600;
+    font-weight: 600;
+    background: transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+
+    p {
+        color: #612F00;
+        font-family: "GothamBook";
+    }
+}
+
+.remover {
+    grid-column: 2;
+    margin-top: 18px;
+    width: 100%;
+    background: #e67600;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    padding: 12px 0;
+    font-size: 15px;
+
+    p {
+        color: #612F00;
+        font-family: "GothamBook";
+    }
+}

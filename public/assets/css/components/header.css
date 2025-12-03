@@ -1,0 +1,296 @@
+@import url('https://fonts.cdnfonts.com/css/akrobat');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend:wght@100..900&display=swap');
+@import url(https://db.onlinewebfonts.com/c/f833a8db3f858c83100d9ed55ea5cec4?family=Brooklyn+Samuels+W00+No5+Bold);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+.mini-carrinho {
+  position: fixed;
+  right: -400px;
+  top: 0;
+  width: 350px;
+  height: 100%;
+  background: #fff;
+  box-shadow: -3px 0 10px rgba(0, 0, 0, 0.15);
+  transition: right 0.35s ease;
+  padding: 15px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+}
+
+.mini-carrinho.abrir {
+  right: 0;
+}
+
+.mini-carrinho .topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mini-carrinho .topo h3 {
+  font-family: 'Gotham Medium';
+  color: #333;
+  margin: 0;
+}
+
+.mini-carrinho .topo button {
+  background: none;
+  border: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.itens {
+  padding: 15px;
+  color: #000000;
+  font-family: 'Gotham Medium';
+}
+
+.mini-carrinho .itens {
+  flex: 1;
+  overflow-y: auto;
+  margin-top: 15px;
+}
+
+.mini-carrinho .item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.mini-carrinho .item img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+.mini-carrinho .item .info {
+  display: flex;
+  flex-direction: column;
+}
+
+.mini-carrinho .ver-carrinho {
+  padding: 12px 0;
+  text-align: center;
+  background: #e67600;
+  color: #fff;
+  font-family: "Brooklyn Samuels W00 No5 Bold";
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+
+.cabecalho {
+  position: relative;
+  color: #f7eedf;
+  text-align: center;
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Quando o header tiver vídeo ativo */
+.cabecalho.com-video {
+  height: 700px;
+
+  .aa {
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    color: #ffffff;
+  }
+
+  .perfil a,
+  .logout button {
+    color: #ffffff;
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+  }
+
+  h4 {
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    margin-right: 15px;
+    display: flex;
+    gap: 10px;
+
+    img {
+      width: 8px;
+      height: 16px;
+      object-fit: cover;
+      margin-top: 3.5px;
+    }
+  }
+}
+
+.cabecalho.sem-video {
+  height: auto;
+  background: #F9F6EF;
+  padding-bottom: 20px;
+
+
+
+
+  a {
+    color: #612F00;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    font-family: "akrobat";
+  }
+
+  .botao {
+    width: 80px;
+    height: 30px;
+    border-radius: 10px;
+    background: #fba555e3;
+    cursor: pointer;
+    border: 1px;
+
+    .aa {
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      color: #ffffff;
+    }
+  }
+
+  .menu a:hover {
+    border: 1px solid #612f00a3;
+  }
+
+  h4 {
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    margin-right: 15px;
+    display: flex;
+    gap: 10px;
+
+    img {
+      width: 8px;
+      height: 16px;
+      margin-top: 3.5px;
+      object-fit: cover;
+    }
+  }
+
+}
+
+.carrinho {
+  width: 35px;
+}
+
+.videoo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 700px;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+/* Parte de cima (topo) */
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 10px;
+  position: relative;
+  /* garante que o conteúdo fique acima do vídeo */
+}
+
+.botao {
+  width: 80px;
+  height: 30px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.652);
+  cursor: pointer;
+  border: 1px;
+}
+
+.botao img {
+  width: 15px;
+}
+
+.perfil,
+.logout {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.perfil a,
+.logout button {
+  color: #612F00;
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  text-decoration: none;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+}
+
+.perfil a:hover {
+  opacity: 0.8;
+}
+
+/* Estilo do logo */
+.logo {
+  margin: 0 auto;
+  display: block;
+  width: 150px;
+}
+
+/* Menu de navegação */
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px 0 40px 0;
+  flex-wrap: wrap;
+
+  a {
+    color: #f7eedf;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 20px;
+    border-radius: 30px;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+    font-family: 'Akrobat', sans-serif;
+  }
+
+  a:hover {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .ativo {
+    border: 1px solid #f7eedf;
+    background: transparent;
+    color: #f7eedf;
+  }
+}

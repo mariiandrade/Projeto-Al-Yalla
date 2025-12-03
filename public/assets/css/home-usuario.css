@@ -1,0 +1,513 @@
+@import url(https://db.onlinewebfonts.com/c/f833a8db3f858c83100d9ed55ea5cec4?family=Brooklyn+Samuels+W00+No5+Bold);
+@import url(https://db.onlinewebfonts.com/c/a9db6cd9116ff56da3875b35444f0c45?family=GothamBook);
+@import url(https://db.onlinewebfonts.com/c/9a2bc11be56851dde98c1b49302cc21a?family=Gotham+Medium);
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #F9F6EF;
+}
+
+
+.fundo {
+  background: url(/assets/imagens/textura2.png);
+}
+
+.container {
+  h1 {
+    margin-top: 50px;
+    text-align: center;
+    font-family: "Brooklyn Samuels W00 No5 Bold";
+    font-size: 49px;
+    color: #ce7725;
+  }
+}
+
+.elastic {
+  width: 1300px;
+  height: 500px;
+  display: flex;
+  overflow: hidden;
+  border-radius: 22px;
+  margin-top: 40px;
+  margin: 60px auto;
+
+
+  .item {
+    width: 400px;
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 20px;
+    transition:
+      flex 0.6s cubic-bezier(.25, .46, .45, 1.4),
+      filter .3s ease;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+
+      transition: transform .7s cubic-bezier(.25, .46, .45, 1.4);
+    }
+
+    h3 {
+      position: absolute;
+      bottom: 25px;
+      left: 25px;
+      color: white;
+      font-size: 28px;
+      text-shadow: 0 3px 10px rgba(0, 0, 0, 0.8);
+    }
+  }
+}
+
+
+/* --- HOVER NO CONTAINER --- */
+.elastic:hover .item {
+  flex: 0.8;
+  filter: brightness(0.6);
+}
+
+/* --- HOVER NO ITEM --- */
+.elastic .item:hover {
+  flex: 3;
+  filter: brightness(1);
+}
+
+.elastic .item:hover img {
+  transform: scale(1.2);
+}
+
+
+/* =========================================================
+   CAMADA 1 — ELEMENTO PRINCIPAL CONTROLADO PELO JS
+   ========================================================= */
+
+.camelo {
+  opacity: 0;
+  transform: translateY(150px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+/* Quando o JS ativar */
+.camelo.aparecer {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.pata {
+  position: absolute;
+  right: 300px;      /* Ajuste até ficar igual à segunda imagem */
+  top: 2px;        /* Ajuste a altura */
+  height: 500px;    /* Ajuste o tamanho conforme necessário */
+  z-index: 5;       /* Atrás ou na frente do texto, depende do que você quiser */
+}
+
+
+ 
+/* =========================================================
+   CAMADA 2 — CONTAINER GERAL
+   ========================================================= */
+
+.imagem {
+  position: relative;
+  width: 100%;
+  height: 447px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.anim-wrapper {
+  flex: 1;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+
+/* =========================================================
+   CAMADA 3 — BASE DOS ITENS ANIMADOS
+   ========================================================= */
+
+.anim-item {
+  position: absolute;
+  height: 500px;
+  z-index: 12;
+  opacity: 0;
+  transform: translateY(150px);
+  will-change: transform, opacity;
+}
+
+/* proteção de renderização */
+.imagem .anim-item {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+
+/* =========================================================
+   CAMADA 4 — POSICIONAMENTO DOS ITENS
+   ========================================================= */
+
+/* Camelo (esquerdo) */
+.anim-item.left {
+  left: 200px;
+  bottom: 0;
+  z-index: 8;
+  /* atrás do bloco2 */
+}
+
+/* Patas (direito) */
+
+
+/* Texto central */
+.center {
+  margin: 150px auto;
+  text-align: center;
+  width: 350px;
+}
+
+.center p {
+  font-size: 23px;
+  font-weight: 600;
+  font-family: "GothamBook";
+}
+
+
+/* =========================================================
+   CAMADA 5 — ANIMAÇÕES (só rodam quando .aparecer é adicionada)
+   ========================================================= */
+
+.anim-item.left.aparecer {
+  animation: appearLeft 1s ease-out forwards;
+}
+
+
+
+/* ===== Keyframes Camelo (Esquerda) ===== */
+@keyframes appearLeft {
+  0% {
+    transform: translateY(150px);
+    opacity: 0;
+  }
+
+  50% {
+    transform: translateY(75px);
+    opacity: 0.5;
+  }
+
+  80% {
+    transform: translateY(20px);
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
+
+.fundo {
+  position: relative;
+  z-index: 7;
+}
+
+.bloco2 {
+  position: relative;
+  z-index: 10;
+}
+
+
+.bloco2 {
+  background: #B45903;
+  width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 15px;
+  padding: 40px 20px;
+}
+
+.bloco2 h1 {
+  font-family: "Brooklyn Samuels W00 No5 Bold";
+  color: white;
+  font-size: 45px;
+  text-align: center;
+  margin-top: 36px;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+/* GRID CARDS */
+.grid-cards {
+  margin-left: 30px;
+  margin-right: 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px 80px;
+  padding: 40px;
+}
+
+.grid-cards .top {
+  margin-top: 20px;
+}
+
+/* CARD BASE */
+.card {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease-out, transform 1s ease-out;
+}
+
+.card h2 {
+  color: #FFFFFF;
+  font-family: "Brooklyn Samuels W00 No5 Bold";
+}
+
+.card h3 {
+  color: #FFD561;
+  font-family: "Gotham Medium";
+}
+
+.card p {
+  color: white;
+  font-family: "Gotham Medium";
+}
+
+/* CLASSE QUE SERA ADICIONADA PELO JS */
+.bloco2 .card.aparecer,
+.bloco2 h1.aparecer {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.atras {
+  background: url(/assets/imagens/textura2.png);
+}
+
+.historia {
+  margin-left: 150px;
+  display: flex;
+  margin-bottom: 30px;
+
+  .foto {
+    margin-top: 70px;
+    margin-left: 100px;
+
+    .imagem {
+      height: 500px;
+      width: 350px;
+    }
+  }
+
+  .texto {
+    margin-left: 20px;
+    margin-top: 100px;
+
+    h1 {
+      color: #C66000;
+      margin-bottom: 20px;
+      font-family: "Brooklyn Samuels W00 No5 Bold";
+    }
+
+    .um {
+      margin-bottom: 30px;
+    }
+
+    p {
+      font-size: 19px;
+      font-weight: 600;
+      width: 700px;
+    }
+  }
+}
+
+.picture {
+  background-image: url("/assets/imagens/picture.png");
+  height: 450px;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  position: relative;
+  z-index: 5;
+}
+
+.sobreposicao {
+  background-color: rgba(0, 0, 0, 0.537);
+  height: 450px;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  color: white;
+  font-family: "Brooklyn Samuels W00 No5 Bold";
+}
+
+.stat {
+  margin-top: 80px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+.icon {
+  width: 60px;
+  margin-bottom: 10px;
+}
+
+.number {
+  font-size: 54px;
+  font-weight: 800;
+}
+
+.label {
+  font-family: "Gotham Medium";
+  margin-top: 5px;
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.56);
+}
+
+.divider {
+  width: 2px;
+  height: 80px;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.esse {
+  height: 60px;
+}
+
+.experiencia {
+  background: url("/assets/imgs/estabelecimento2.png") no-repeat center center / cover;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  width: 1200px;
+  border-radius: 20px;
+  height: 700px;
+
+
+  /* O QUE FAZ SUBIR */
+  margin: -80px auto 60px;
+
+
+  background: url("/assets/imagens/estabelecimento2.png") no-repeat center center / cover;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  width: 1200px;
+  border-radius: 20px;
+  height: 700px;
+
+  /* FIXA ENTRE AS SEÇÕES */
+  position: relative;
+  margin: -120px auto 80px;
+  /* controla o quanto ela “entra” na picture */
+  z-index: 20;
+  /* garante que fique acima da imagem */
+
+
+  .titulos {
+    padding: 30px;
+
+    h1 {
+      font-family: "Brooklyn Samuels W00 No5 Bold";
+      color: #B45903;
+    }
+
+    h3 {
+      font-weight: 400;
+      font-size: 15px;
+      font-family: "GothamBook";
+    }
+  }
+
+}
+
+
+
+.hover {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 30px;
+}
+
+.item {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all .4s ease;
+  cursor: pointer;
+  width: 700px;
+
+
+  hr {
+    color: rgba(255, 255, 255, 0.623);
+    width: 700px;
+  }
+
+  .title {
+    font-family: "Brooklyn Samuels W00 No5 Bold";
+    padding: 20px;
+    font-size: 22px;
+    ;
+
+
+  }
+
+  .content {
+    max-height: 0;
+    opacity: 0;
+    padding: 0 20px;
+    transition: all .4s ease;
+
+    p {
+      color: black;
+      font-size: 18px;
+    }
+
+  }
+}
+
+.item.ativo .content {
+  max-height: 500px;
+  opacity: 1;
+  padding: 20px;
+
+  p {
+    color: black;
+    font-family: "GothamBook";
+  }
+}
+
+.title.um {
+  color: #BA794D;
+  border-top: 6px solid #BA794D;
+}
+
+.title.dois {
+  color: #f27826;
+  border-top: 6px solid #f27826;
+}
+
+.title.tres {
+  color: #DDB762;
+  border-top: 6px solid #DDB762;
+}
+
+.title.quatro {
+  color: #8FC7DB;
+  border-top: 6px solid #8FC7DB;
+}

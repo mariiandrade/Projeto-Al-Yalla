@@ -1,0 +1,134 @@
+@import url(https://db.onlinewebfonts.com/c/9a2bc11be56851dde98c1b49302cc21a?family=Gotham+Medium);
+@import url(https://db.onlinewebfonts.com/c/f833a8db3f858c83100d9ed55ea5cec4?family=Brooklyn+Samuels+W00+No5+Bold);
+@import url(https://db.onlinewebfonts.com/c/a9db6cd9116ff56da3875b35444f0c45?family=GothamBook);
+*{
+    margin: 0;
+    padding:0;
+}
+
+body{
+    background: url(/assets/imgs/fundo.png);
+}
+
+.titulo{
+    margin-left: 30px;
+   
+    h1{
+        color: #612F00;
+         font-family: "Brooklyn Samuels W00 No5 Bold";
+    }
+    p{
+        
+             font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+         color: #727272;
+    }
+}
+
+
+.pessoais {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  margin: 50px auto;
+  max-width: 950px;
+  overflow: hidden;
+  font-family:  "Brooklyn Samuels W00 No5 Bold";
+
+  .cabecalho {
+  background: linear-gradient(90deg, #ff3b30, #ff9a3b);
+  color: white;
+  padding: 12px 20px;
+}
+h2{
+    display:flex;
+    align-items: center;
+    gap: 10px;
+    img{
+        height: 40px;
+    }
+}
+
+ h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+input{
+    height: 50px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 0;
+  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+  border-radius: 6px;
+  font-size: 15px;
+  background-color: #fafafa;
+  transition: 0.3s border-color, 0.3s background-color;
+
+}
+}
+ .conteudo {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 25px 20px;
+}
+
+
+.pessoais .nome,
+.pessoais .email {
+  display: flex;
+  flex-direction: column;
+}
+
+.log{
+    display: flex;
+    gap: 30px;
+    input{
+        width: 430px;
+    }
+}
+.log2{
+    display: flex;
+    gap: 30px;
+    input{
+        width: 430px;
+    }
+
+}
+
+.outros{
+    display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+}
+ .aviso{
+    background-color: #f9c8423d;
+    color: #612F00;
+    padding: 15px 15px;
+    border-radius: 6px;
+      box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+
+ }
+
+.botao1{
+    gap: 5px;
+    display: flex;
+    align-items: center;
+      background: linear-gradient(90deg, #ff3b30, #ff9a3b);
+      border: 0;
+      padding: 15px 20px;
+      border-radius: 6px;
+      color: white;
+      font-family: "Brooklyn Samuels W00 No5 Bold";
+      font-size: 19px;
+      width: 250px;
+      margin: auto;
+      margin-bottom: 30px;
+      
+      img{
+        height: 35px;
+      }
+}

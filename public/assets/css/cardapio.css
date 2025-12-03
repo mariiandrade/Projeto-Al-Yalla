@@ -1,0 +1,267 @@
+/* fonts (se estiverem registradas no servidor) */
+@import url(https://db.onlinewebfonts.com/c/9a2bc11be56851dde98c1b49302cc21a?family=Gotham+Medium);
+@import url(https://db.onlinewebfonts.com/c/f833a8db3f858c83100d9ed55ea5cec4?family=Brooklyn+Samuels+W00+No5+Bold);
+@import url(https://db.onlinewebfonts.com/c/a9db6cd9116ff56da3875b35444f0c45?family=GothamBook);
+
+:root{
+  --marrom:#5c2c00;
+  --marrom-esc:#612F00;
+  --bg-white: #fffdfa;
+}
+
+
+body {
+  
+  background-image: url("/assets/imagens/background.png");
+  background-repeat: repeat;
+  color: #2b1f14;
+}
+
+.pagina-cardapio {
+  padding: 40px 50px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.cabecario {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 1px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  color: var(--marrom);
+  margin: 0;
+  font-weight: 700;
+  font-family: "Brooklyn Samuels W00 No5 Bold";
+}
+
+.hero p {
+  font-size: 20px;
+  color: var(--marrom);
+  font-family: "Gotham Medium";
+  margin-top: 8px;
+}
+
+.titulo-secao {
+  margin-top: 40px;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--marrom);
+  font-family: "Brooklyn Samuels W00 No5 Bold";
+}
+
+/* ===========================
+   GRID PADRÃO (ENTRADAS, MASSAS, ETC)
+   =========================== */
+.grid-cards {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+/* CARD PADRÃO (usado dentro do grid) */
+.grid-cards .card {
+  background: var(--bg-white);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  box-shadow: rgba(100, 100, 111, 0.12) 0px 6px 22px;
+  min-height: 420px; /* garante altura consistente */
+}
+
+/* area da imagem (fixa) */
+.card .imagem {
+  position: relative;
+  width: 100%;
+  height: 210px; /* altura fixa da imagem do card */
+  overflow: hidden;
+  background: #eee;
+}
+
+.card .imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* badge de preço sobre a imagem (grid) */
+.card .preco {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(97,47,0,0.95);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+  z-index: 3;
+  font-family: "GothamBook";
+}
+
+
+
+/* conteudo textual (flexível) */
+.card .conteudo {
+  padding: 18px;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card .tito {
+  font-family: "Gotham Medium";
+  font-size: 20px;
+  color: var(--marrom);
+  margin: 0;
+  text-align: center;
+}
+
+.card .descricao {
+  font-size: 15px;
+  color: #3a2a1a;
+  margin: 0;
+  line-height: 1.45;
+  flex: 1 1 auto;
+  text-align: center;
+}
+
+.descricao {
+  font-family: "GothamBook";
+  text-align: center;
+}
+
+/* botão adicionar (grid) - sempre no final do card */
+.card .adicionar {
+  margin: 12px 18px 18px 18px;
+  width: calc(100% - 36px);
+  background: var(--marrom-esc);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  padding: 12px 0;
+  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* pequeno botão usado no carrossel */
+.botao-carrinho.overlay {
+  bottom: 12px;
+  right: 12px;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  background: rgba(0,0,0,0.0);
+  z-index: 4;
+}
+
+.botao-carrinho.overlay img {
+  width: 22px;
+  height: 22px;
+}
+
+/* ===========================
+   CARROSSEL DE BEBIDAS
+   =========================== */
+.carrossel-bebidas {
+  display: flex;
+  overflow-x: auto;
+  gap: 22px;
+  scroll-behavior: smooth;
+  padding: 18px 0;
+  cursor: grab;
+  align-items: flex-start;
+}
+
+.carrossel-bebidas .bebida {
+  width: 250px;
+  min-width: 250px;
+  background: var(--bg-white);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: rgba(100, 100, 111, 0.12) 0px 6px 22px;
+}
+
+/* imagem dentro do carrossel (visual diferente do grid) */
+.carrossel-bebidas .bebida .imagem {
+  align-items: center;
+  overflow: hidden;
+}
+
+.carrossel-bebidas .bebida .imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carrossel-bebidas .bebida .preco {
+  font-family: "GothamBook";
+  color: #120202;
+  font-weight: 700;
+  margin-left: 85px;
+
+}
+
+.carrossel-bebidas .bebida .tito {
+  font-size: 18px;
+  margin: 8px 12px 4px;
+  text-align: center;
+  font-family: "Gotham Medium";
+}
+
+/* ===========================
+   BOTAO LOGIN (quando não logado)
+   =========================== */
+.botao-login-para-adicionar {
+  display: inline-block;
+  margin: 12px 18px 18px 18px;
+  padding: 10px 14px;
+  background: #8a5a34;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* SCROLLBAR carrossel */
+.carrossel-bebidas::-webkit-scrollbar {
+  height: 8px;
+}
+.carrossel-bebidas::-webkit-scrollbar-thumb {
+  background: #c99a74;
+  border-radius: 10px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 1024px) {
+  .grid-cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .pagina-cardapio { padding: 20px; }
+  .grid-cards { grid-template-columns: 1fr; }
+  .card { min-height: auto; }
+  .card .imagem { height: 200px; }
+  .carrossel-bebidas { gap: 14px; padding: 12px 0; }
+}
